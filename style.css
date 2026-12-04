@@ -22,7 +22,7 @@ body{
     background-color: rgb(20, 3, 41);
 }
 .fundo{
-    background-image: linear-gradient(rgba(87, 1, 124, 0.767), rgba(19, 0, 88, 0.788)), url(image/nuvem.jpeg);
+    background-image: linear-gradient(rgba(34, 1, 124, 0.767), rgba(38, 0, 88, 0.788)), url(image/nuvem.jpeg);
     background-size: cover;
     height: 80vh;
     display: flex;
@@ -45,4 +45,12 @@ body{
 .transparente p{
     color: white;
     font-size: 18px;
+}
+.grid{
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 25px;
+}
+.card{
+    background-color: rgb(48, 6, 99);
 }
