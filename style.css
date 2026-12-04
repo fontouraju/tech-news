@@ -126,3 +126,67 @@ footer {
     margin-top: 50px;
     border-top: 1px solid rgb(57, 38, 80);
 }
+.cronograma {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.cronograma h2 {
+    color: white;
+    margin-bottom: 25px;
+}
+table {
+    width: 70%;
+    border-radius: 15px;
+   background-color: rgb(29, 21, 48);
+    color: white;
+    overflow: hidden;
+}
+table th {
+     background-color: rgb(75, 35, 110);
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+table td {
+    padding: 16px;
+}
+
+table tr:hover {
+    background-color: rgb(50, 30, 75);
+}
+.contato{
+    background-color: rgb(29, 21, 48);
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+.contato h2{
+   color: white;
+    font-size: 30px;
+    padding: 20px;
+}
+label {
+    color: white;
+    margin-bottom: 8px;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(24, 6, 39);
+    border: 1px solid gray;
+    border-radius: 6px;
+    color: white;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+}
+button {
+    background-color:  rgb(50, 30, 75);
+    color:  white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
