@@ -157,36 +157,44 @@ table td {
 table tr:hover {
     background-color: rgb(50, 30, 75);
 }
-.contato{
+.contato {
     background-color: rgb(29, 21, 48);
-    padding: 30px;
+    padding: 35px;
     border-radius: 15px;
-    margin-top: 30px;
+    margin: 30px auto;
+    width: 50%;
+    
 }
-.contato h2{
-   color: white;
+.contato h2 {
+    color: rgb(192, 132, 252);
     font-size: 30px;
-    padding: 20px;
+    padding: 10px 0 20px;
+    text-align: center;
 }
 label {
-    color: white;
+    color: rgb(245, 243, 250);
+    display: block;
     margin-bottom: 8px;
 }
 input {
     width: 100%;
     padding: 12px;
-    background-color: rgb(24, 6, 39);
-    border: 1px solid gray;
+    background-color: rgb(16, 11, 29);
+    border: 1px solid rgb(80, 60, 100);
     border-radius: 6px;
     color: white;
     box-sizing: border-box;
     margin-bottom: 18px;
 }
 button {
-    background-color:  rgb(50, 30, 75);
-    color:  white;
+    background-color: rgb(168, 85, 247);
+    color: white;
     border: none;
     padding: 12px 28px;
     border-radius: 6px;
     font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(126, 34, 206);
 }
