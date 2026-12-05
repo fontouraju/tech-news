@@ -5,13 +5,15 @@ header {
     padding: 20px 50px;
     background-color: rgb(50, 27, 80);
 }
-
-header>a {
+.logo {
+    color: white;
     font-size: 25px;
     font-weight: bold;
-    color: rgb(192, 132, 252);
 }
 
+.logo span {
+    color: rgb(192, 132, 252);
+}
 .navegar {
     display: flex;
     align-items: center;
